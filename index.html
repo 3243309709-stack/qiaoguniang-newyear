@@ -13,25 +13,53 @@
 <section id="s2"><small>第二幕 · 思念的旅行</small><div class="star">✦</div><h1>来自远方的星星</h1><p>它越过山川，穿过人海，
 只为了找到我最想见的人。
 宝贝，你的专属新年礼物已抵达。</p><button onclick="go(3)">接住星星 ✧</button></section>
-<section id="s3"><div class="skyend"><p id="firecaption">第一束烟花，送给我们的相遇。</p><button id="afterfire" onclick="go(4)" style="visibility:hidden">我们的故事，还没有结束 ♡</button></div></section><section id="s4">
+<section id="s3"><div class="skyend"><p id="firecaption">第一束烟花，送给我们的相遇。</p><button id="afterfire" onclick="go(4)" style="visibility:hidden">我们的故事，还没有结束 ♡</button></div></section>
+<section id="s4">
 <div class="panel movie-panel">
 <small>第三幕 · 私人放映 · 只为巧姑娘</small>
 <h1>穿越星河，只为奔向你</h1>
-<p class="movie-intro">这是一部只属于我们两个人的冬日电影。<br/>戴上耳机，横过手机，慢慢看完这份来自河北的新年礼物。</p>
-<div class="movie-frame">
-<video controls="" id="movie" playsinline="" poster="poster.jpg" preload="metadata" webkit-playsinline="">
-<source src="./newyear-mobile.mp4" type="video/mp4"/>
-        你的浏览器暂不支持播放这段视频，请尝试使用手机浏览器打开。
-      </video>
+<p class="movie-intro">
+这是一部只属于我们两个人的冬日电影。<br/>
+点击下方按钮，打开百度网盘播放完整视频。
+看完后，切回这个网页，继续收下后面的新年祝福。
+</p>
+
+<div style="margin:24px auto 18px;padding:20px 14px;border:1px solid #efd1ab55;border-radius:20px;background:#080c21bb">
+<div style="font-size:42px;margin-bottom:8px">🎬</div>
+<p style="margin:8px 0 14px">我们的专属爱情电影，已经为你准备好了。</p>
+
+<a href="https://pan.baidu.com/s/1zBTtyvOrykKO_mK7-Dwhrw?pwd=cv4s"
+target="_blank"
+rel="noopener noreferrer"
+style="display:inline-block;text-decoration:none;border:1px solid #ffdbad99;background:#372c49;color:#ffe8c7;padding:14px 22px;border-radius:40px;font-size:16px;margin:8px 4px">
+打开百度网盘观看完整电影 ♡
+</a>
+
+<p style="font-size:15px;margin:12px 0 4px">
+如需提取码，请输入：
+<strong style="letter-spacing:.18em;color:#ffdcac">cv4s</strong>
+</p>
 </div>
-<p class="note movie-hint">建议横屏观看 · 视频自带背景音乐 · 点击播放开始专属放映</p>
-<p class="movie-end" hidden="" id="movieEnd">谢谢你看完这部电影。故事里的烟花结束了，但我想和你一起走过的日子，才刚刚开始。♡</p>
+
+<p class="note movie-hint">
+建议横屏观看 · 视频约2分钟 · 播放结束后返回本网页
+</p>
+
+<div class="movie-frame" style="display:none">
+<video id="movie" playsinline preload="none"></video>
+</div>
+
+<p class="movie-end" hidden id="movieEnd">
+谢谢你看完这部电影。故事里的烟花结束了，但我想和你一起走过的日子，才刚刚开始。♡
+</p>
+
 <div class="filmnav">
 <button onclick="go(3)">返回星空烟花</button>
-<button onclick="go(5)">继续我们的故事 ♡</button>
+<button onclick="go(5)">看完电影，继续我们的故事 ♡</button>
 </div>
 </div>
 </section>
+
 <section id="s5"><div class="panel"><small>第四幕 · 终有一天，我们会相拥</small><h1>每一个有你的季节</h1><p>春天一起看花开，夏天一起追日落。
 秋天一起踏落叶，冬天一起等初雪。</p><p>我期待有一天，
 把曾经遥远的想念，
